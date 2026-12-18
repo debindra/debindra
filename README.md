@@ -1,10 +1,18 @@
-- 👋 Hi, I’m @debindra
-- 👀 I’m interested in coding
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+### नमस्ते, I'm Deb 👋
 
-<!---
-debindra/debindra is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+```c
+#include <coffee.h>
+
+struct developer rajiv = {
+    .based_in = "Kathmandu, Nepal",
+    .teaches  = { "C Programming", "Operating Systems" },
+    .building = "Bodhi: WhatsApp-first AI for Nepali schools",
+    .speaks   = { "English", "नेपाली" },
+};
+
+int main(void) {
+    for (;;) { learn(); build(); teach(); }
+}
+```
+
+<sub>📫 [Email](mailto:deb.katwal) · [LinkedIn](https://www.linkedin.com/in/debindra-katwal-47084463/)</sub>
