@@ -1,5 +1,9 @@
+<h3 align="center">Debindra Katwal</h3>
+<p align="center"><sub>Principal Engineer · Kathmandu, Nepal</sub></p>
+
+```console
 $ whoami
-principal engineer · 13+ years · still writes code
+principal engineer · 12+ years · still writes code
 
 $ cat focus.txt
 systems    national-scale platforms for government and public health
@@ -13,3 +17,9 @@ exploring  LLMs in production
 
 $ cat principles.md
 simple > clever · reviewed > fast · documented > remembered
+```
+
+<p align="center">
+  <a href="mailto:deb.katwal@gmail.com">email</a> ·
+  <a href="https://www.linkedin.com/in/debindra-katwal-47084463/">linkedin</a> ·
+</p>
