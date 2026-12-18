@@ -18,6 +18,9 @@ building     AI products for education
 
 $ cat principles.md
 simple > clever · reviewed > fast · documented > remembered
+
+$ cat philosophy.md
+build it simple. leave it readable for whoever comes next.
 ```
 
 <p align="center">
