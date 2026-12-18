@@ -1,18 +1,15 @@
-### नमस्ते, I'm Deb 👋
+$ whoami
+principal engineer · 13+ years · still writes code
 
-```c
-#include <coffee.h>
+$ cat focus.txt
+systems    national-scale platforms for government and public health
+design     architecture · APIs · multi-tenant · offline-first
+delivery   code review · secure development · release management
+people     leading teams · mentoring · teaching at university
 
-struct developer rajiv = {
-    .based_in = "Kathmandu, Nepal",
-    .teaches  = { "C Programming", "Operating Systems" },
-    .building = "Bodhi: WhatsApp-first AI for Nepali schools",
-    .speaks   = { "English", "नेपाली" },
-};
+$ cat now.txt
+building   AI products for education
+exploring  LLMs in production
 
-int main(void) {
-    for (;;) { learn(); build(); teach(); }
-}
-```
-
-<sub>📫 [Email](mailto:deb.katwal) · [LinkedIn](https://www.linkedin.com/in/debindra-katwal-47084463/)</sub>
+$ cat principles.md
+simple > clever · reviewed > fast · documented > remembered
